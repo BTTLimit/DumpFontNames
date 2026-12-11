@@ -1,0 +1,23 @@
+﻿DumpFontNames portable 1.1.0
+Third-party notices
+
+Python 3.12
+  Copyright (c) Python Software Foundation.
+  License: PSF License Agreement.
+  https://www.python.org/
+  Full text: licenses\Python-LICENSE.txt
+
+fontTools 4.68.0
+  Copyright (c) 2017 Just van Rossum
+  License: MIT.
+  https://github.com/fonttools/fonttools
+  Full text: licenses\fontTools-LICENSE.txt
+
+PyInstaller 6.22.3 (bootloader)
+  Copyright (c) 2010-2023, PyInstaller Development Team
+  Copyright (c) 2005-2009, Giovanni Bajo
+  Based on previous work under copyright (c) 2002 McMillan Enterprises, Inc.
+  License: GPL v2 with a special exception that permits distribution of
+  bundled applications under other licenses.
+  https://pyinstaller.org/
+  Full text: licenses\PyInstaller-COPYING.txt

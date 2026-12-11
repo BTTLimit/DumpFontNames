@@ -1,0 +1,15 @@
+# PyInstaller
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# 运行产物
+rename-log.csv
+*.csv
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+.DS_Store
