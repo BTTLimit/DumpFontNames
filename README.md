@@ -21,6 +21,17 @@
 - 拖到 `RenameFonts.cmd` 上则按家族名重命名（中文优先）。
 - 常用参数：`--face N`（TTC 第几个 face）、`--ids 1,4,6,16`（只看这几个 nameID）、`--rename` / `--dry-run` / `--rename-log`。
 
+## 参与程度
+
+| 环节 | 谁做的 |
+| --- | --- |
+| 需求、方向、验收 | 用户 |
+| 代码实现、文档、调试 | AI（DeepSeek Harness 会话） |
+
+解析、重命名、PyInstaller 打包全部由 AI 写。
+
+> 仓库的提交作者都是账号本人——AI 没有独立账号，所以参与程度只能这样说明，`git log` 里看不出来。
+
 <details>
 <summary>详细说明（原有内容）</summary>
 
