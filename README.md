@@ -2,6 +2,30 @@
 
 查看字体文件里**完整的 name 表**，并按字体家族名把文件重命名。Windows 便携版，解压即用。
 
+## 功能
+
+- 打印 `name` 表**全部**平台 / 语言记录，不只当前 UI 显示的那一条
+- 抬头直接给出 GDI 中英文名、Typographic 名、Full name、PostScript 名——重命名就靠这几个
+- 按家族名一键重命名：中文优先，自动处理字重后缀、TTC 多家族、重名 (2)(3)
+- 已安装 / 系统字体默认拒绝重命名（避免破坏注册信息）；`--dry-run` 可先预览
+- `--csv` 导出（UTF-8 BOM，Excel 直接开）
+
+## 安装
+
+- **用现成的**：从 [Releases](https://github.com/BTTLimit/DumpFontNames/releases) 下载 `DumpFontNames-portable-v*.zip`，解压即用，不需要 Python。
+- **从源码跑**：`pip install fonttools`，然后 `python DumpFontNames.py 字体.ttf`。
+
+## 使用
+
+- 把 `.ttf` / `.otf` / `.ttc` 拖到 `DumpFontNames.exe` 上看名字。
+- 拖到 `RenameFonts.cmd` 上则按家族名重命名（中文优先）。
+- 常用参数：`--face N`（TTC 第几个 face）、`--ids 1,4,6,16`（只看这几个 nameID）、`--rename` / `--dry-run` / `--rename-log`。
+
+<details>
+<summary>详细说明（原有内容）</summary>
+
+查看字体文件里**完整的 name 表**，并按字体家族名把文件重命名。Windows 便携版，解压即用。
+
 做字幕 / 排版的人大概都遇到过：字体在系统里叫“微软雅黑”，在 Aegisub 里叫另一个名字，在 Word 里又是第三个。
 一个 `.ttf` 里通常躺着好几十条 name 记录（不同平台、不同语言各一套），普通查看器只给你看它想让你看的那一条。这个工具把**全部**记录打出来。
 
@@ -125,3 +149,5 @@ Python 3.12、fontTools 4.68.0、PyInstaller 6.22.3。许可证全文见 [`licen
 ## 许可
 
 [MIT](LICENSE)
+
+</details>
